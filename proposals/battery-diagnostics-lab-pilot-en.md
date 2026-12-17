@@ -75,6 +75,20 @@ Over 18 months, the project will establish one pilot center and a limited collec
 
 ## 2.2 Project Rationale
 
+**End-of-life batteries are arriving now, not in the future.** About 45% of Mongolia’s vehicles are hybrids, most of them imported used from Japan. MCBI’s scenario estimate (base case) is that ≈40,000 hybrid packs (≈1,800 tonnes) reach end of life every year, ≈9,700 tonnes over 2026–2030. Most are “reconditioned” informally by cell swapping in repair shops, and the rest are discarded. Deciding for each pack whether to reuse, repair, send to material recovery or quarantine it is exactly the A/B/C/D grading this project provides.
+
+| **Stream** | **2025** | **2035** | **2040** |
+|---|---:|---:|---:|
+| Hybrid (NiMH, some Li-ion) | ≈1,800 t | ≈2,000 t | ≈1,700 t |
+| Electric vehicles (Li-ion) | ≈6 t | ≈360 t | ≈1,700 t |
+| Lead-acid starter batteries | ≈5,800 t | ≈8,300 t | ≈9,400 t |
+
+*Table: End-of-life batteries, tonnes per year (base case). Scenario estimates, not forecasts.*
+
+Because EV battery volumes stay small until about 2035, a large plant is not needed now. Instead, the 18-month pilot will take in 1–2% of the annual hybrid flow (300–800 packs) and measure the share of packs that can be refurbished and their market price. These two numbers decide whether the centre can sustain itself after the pilot: in the base case it breaks even at ≈1,800 packs per year.
+
+*Sources: Ministry of Road and Transport (UNESCAP, 2025); National Statistics Office; MCBI scenario estimates (GitHub: research/waste-projection-2025-2040.md, research/financial-feasibility.md).*
+
 Before a large-scale reprocessing plant can be planned outright, the battery flow, chemical composition, SOH, logistics, safety practices, and market channels need to be tested in practice. The pilot center will close this information gap and form the basis for the next decisions on policy, standards, and investment.
 
 ## 2.3 Policy and Permitting Principles
@@ -294,20 +308,22 @@ Classification thresholds will be set according to battery chemistry, manufactur
 
 Final figures will be determined by site, design, permitting requirements, battery voltage/chemistry, equipment technical specifications, and supplier quotes. The table below is the basic framework for developing the budget together with donors, partners, and investors.
 
+The amounts below are a preliminary estimate (v0.1, Dec 2026; 1 USD = 3,600 MNT). See [budget/README.md](../budget/README.md) for every line item and assumption. Final figures will be confirmed with supplier quotes.
+
 | **No.** | **Budget Category**                                       | **Basis of Estimate**                         | **Amount (MNT)** |
 |---------|-----------------------------------------------------------|-----------------------------------------------|------------------|
-| 1       | Baseline research, detailed technical-economic assessment | Person-months, travel, data                   | TBD              |
-| 2       | Design, permitting, legal/safety consulting               | Contracts, fees, certification                | TBD              |
-| 3       | Facility, renovation, engineering infrastructure          | m², lease/renovation, ventilation, electrical | TBD              |
-| 4       | Safe storage, fire and monitoring systems                 | Technical specification, 3 quotes             | TBD              |
-| 5       | Diagnostic and measurement equipment                      | Technical specification, calibration          | TBD              |
-| 6       | IT, QR, database, cybersecurity                           | Licensing, development, hardware              | TBD              |
-| 7       | PPE, packaging, transport, consumables                    | Unit price × planned quantity                 | TBD              |
-| 8       | Human resources, training, professional services          | Person-months, training days                  | TBD              |
-| 9       | Communications, stakeholder engagement, materials         | Events, publications, translation             | TBD              |
-| 10      | Monitoring, audit, insurance                              | Contracted services                           | TBD              |
-| 11      | Contingency                                               | 5–10% of approved direct costs                | TBD              |
-|         | TOTAL                                                     |                                               | TBD              |
+| 1       | Baseline research, detailed technical-economic assessment | Person-months, travel, data                   | 45,000,000 (≈ $12,500) |
+| 2       | Design, permitting, legal/safety consulting               | Contracts, fees, certification                | 56,000,000 (≈ $15,556) |
+| 3       | Facility, renovation, engineering infrastructure          | m², lease/renovation, ventilation, electrical | 149,250,000 (≈ $41,458) |
+| 4       | Safe storage, fire and monitoring systems                 | Technical specification, 3 quotes             | 124,800,000 (≈ $34,667) |
+| 5       | Diagnostic and measurement equipment                      | Technical specification, calibration          | 129,200,000 (≈ $35,889) |
+| 6       | IT, QR, database, cybersecurity                           | Licensing, development, hardware              | 50,200,000 (≈ $13,944) |
+| 7       | PPE, packaging, transport, consumables                    | Unit price × planned quantity                 | 76,000,000 (≈ $21,111) |
+| 8       | Human resources, training, professional services          | Person-months, training days                  | 474,425,000 (≈ $131,785) |
+| 9       | Communications, stakeholder engagement, materials         | Events, publications, translation             | 25,000,000 (≈ $6,944) |
+| 10      | Monitoring, audit, insurance                              | Contracted services                           | 42,000,000 (≈ $11,667) |
+| 11      | Contingency                                               | 5–10% of approved direct costs                | 117,187,500 (≈ $32,552) |
+|         | TOTAL                                                     |                                               | **1,289,062,500 (≈ $358,073)** |
 
 ## 12.1 Budget Approval Principles
 

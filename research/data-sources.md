@@ -94,7 +94,7 @@ This document provides comprehensive source attribution and validation methodolo
 | Average Battery Size (2024–2025) | 55 kWh | Trend toward higher capacity models |
 | Battery Lifespan | 8–10 years | Manufacturer specs; 70–80% SoH degradation threshold |
 | Second-Life Reuse Rate | 20–30% | Preliminary; needs validation against regional pilots |
-| Technology Mix | ~95% Li-ion / ~5% LFP | Estimated from Chinese import market |
+| Technology Mix | ~100% Li-ion; within Li-ion, mostly LFP (≈ 75%) and the rest NMC/NCA | LFP is itself a Li-ion chemistry (the earlier "~95% Li-ion / ~5% LFP" split was wrong). LFP was 74.6% of China's EV battery installations in 2024 (CABIA, via [SMM](https://news.metal.com/newscontent/103137610/Chinas-annual-power-battery-installation-volume-shoots-up-415-in-2024)); Mongolia's EV imports are mostly Chinese. Mongolian chemistry mix not yet verified |
 
 ### Calculated Metrics (Issue #7 Comment #1)
 
@@ -171,13 +171,20 @@ This document provides comprehensive source attribution and validation methodolo
 | Black Mass Revenue | €1,200–1,800/tonne | Current market prices (2024–2026) | Low (volatile) |
 | Plant Efficiency | 80% utilization | Standard recycling facility assumption | Medium |
 
-### Break-Even Analysis
-- **Break-even throughput:** 1,100–1,300 t/year
-- **Payback period (1,500t hub):** 5–7 years
-- **Target IRR:** 12–18% (infrastructure benchmark)
-- **Estimated IRR (1,500t hub):** 14–18% (base case) / 12–14% (if metal prices -20%)
+### Break-Even Analysis (revised December 2026)
 
-**Status:** ⏳ Needs validation against specific project quotes and metal price volatility index
+The earlier estimates in this section (break-even 1,100–1,300 t/year, payback 5–7 years, IRR 14–18%) are **withdrawn**. They did not account for how much feedstock Mongolia can actually supply, and they appear to have valued all input as black mass.
+
+The revised model ([models/financial_model.py](../models/financial_model.py), write-up in [financial-feasibility.md](financial-feasibility.md)) uses the same CAPEX, OPEX and black-mass price ranges above, plus the feedstock from the [waste projection](waste-projection-2025-2040.md):
+
+- **Margin per tonne of input:** ≈ €165/t (black mass 45% × €1,500 + other metals 20% × €1,200 − OPEX €750), before ≈ €250,000/year fixed costs
+- **Feedstock (base case):** ≈ 400 t (2030), ≈ 1,000 t (2035); 80% utilisation (1,200 t) only around 2036–2037, and only if EPR-driven collection reaches 60–70%
+- **NPV (12%, 15 years):** negative for start years 2030, 2035 and 2038 (≈ −€5 M without a gate fee)
+- **IRR:** not positive without a gate fee
+- **Gate fee needed for NPV = 0:** ≈ €600–900 per tonne, which would have to be funded through a battery EPR scheme
+- **Target IRR:** 12–18% (infrastructure benchmark), not reached under current assumptions
+
+**Status:** ⏳ Scenario estimate. To be updated with Mongolian labour, energy and logistics costs, supplier quotes, and the pilot's measured share of reusable packs.
 
 ---
 
