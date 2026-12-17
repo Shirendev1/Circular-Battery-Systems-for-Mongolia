@@ -1,6 +1,6 @@
 # Санхүүжүүлэгч ба түншийн жагсаалт / Funders and Partners
 
-**Төлөв:** v0.1, 2026 оны 12-р сарын 17. Хугацаа, дүнг хүсэлт гаргахаас өмнө албан ёсны хуудаснаас **заавал** дахин шалгана. Зарим мэдээлэл гуравдагч сайтаас авсан, тэдгээрийг «шалгаагүй» гэж тэмдэглэсэн.
+**Төлөв:** v0.2, 2026 оны 12-р сарын 17. Хугацаа, дүнг хүсэлт гаргахаас өмнө албан ёсны хуудаснаас **заавал** дахин шалгана. Зарим мэдээлэл гуравдагч сайтаас авсан, тэдгээрийг «шалгаагүй» гэж тэмдэглэсэн.
 
 Санхүүжүүлэх ажил: [18 сарын оношилгооны лабораторийн пилот](../proposals/battery-diagnostics-lab-pilot-mn.md), [төсөв](../budget/README.md) ≈1.29 тэрбум ₮ (≈ $358,000).
 
@@ -40,9 +40,44 @@
 | 11 | **ЕХ — SWITCH-Asia** | €2.5–4 сая (зардлын 25–75%) | Пилотоо өргөтгөх (scale-up) олон улсын консорциумд зориулсан. Монгол хамрагдах эсэх, хугацааг EU Funding & Tenders порталаас шалгах |
 | 12 | **GCF** (МНСК эсвэл ХасБанкаар дамжуулан) | Том хэмжээ | Зөвхөн EPR-ийн санхүүжилт, хангалттай урсгалтай үед |
 
+## Дотоодын эх үүсвэр
+
+Гадаадын тусламж нь эхний эрсдэлтэй 1–2 жилд л хэрэгтэй. Төв урт хугацаанд **дотоодын орлого, дотоодын санхүүжилтээр** амьдрах ёстой. MCBI ХХК-ийн хувьд эдгээрийн ихэнхэд шууд оролцох боломжтой, ашгийн бус түнш шаардлагагүй.
+
+### А. Үйлчилгээний орлого (хамгийн тогтвортой)
+
+| # | Хэнээс | Юуны төлөө | Дараагийн алхам |
+|---|---|---|---|
+| D1 | **Гибрид засварын газрууд, такси/флотын компаниуд** | Батарейн оношилгоо, модулийн шалгалт, «засах уу, солих уу» гэсэн дүгнэлт | 10–20 засварын газар, 2–3 флотын компанитай ярилцаж үнийн санал, хэрэгцээг тодруулах. Пилотын өмнө урьдчилсан гэрээ (letter of intent) авах |
+| D2 | **Авто импортлогчид, дилерүүд** | Хаягдал батарейг хүлээн авах сайн дурын гэрээ (EPR-ийн өмнөх туршилт), нэг батарейд ногдох хураамж | 3–5 том импортлогчтой уулзаж «EPR хууль гарахаас өмнө бэлтгэе» гэж санал болгох |
+| D3 | **Уул уурхайн компаниуд** | Уурхайн хаягдал батарейг (хар тугалгат, UPS, лити-ион) аюулгүй хүлээн авах, ангилах үйлчилгээ. Тэдний ESG тайланд хэрэгтэй | Оюу толгой, Эрдэнэс Монгол зэрэг компаниудын байгаль орчны хэлтэст үйлчилгээний санал илгээх |
+
+### Б. Төр, засаг захиргаа
+
+| # | Эх үүсвэр | Юу өгөх боломжтой | Тайлбар, дараагийн алхам |
+|---|---|---|---|
+| D4 | **EPR (үйлдвэрлэгчийн өргөтгөсөн хариуцлага)** | Урт хугацаанд хамгийн том эх үүсвэр: импортлогчдын төлбөрөөр хаягдал батарейг цуглуулж, боловсруулах | Хог хаягдлын тухай хууль (2017) аюултай хаягдлыг ерөнхийд нь зохицуулдаг. Батарейн тусгай EPR одоогоор байхгүй бололтой (шалгах). ITU-ийн 2024–2026 оны төсөл Монголд EPR-ийн зохицуулалтын зөвлөмж боловсруулж байна. **Байгаль орчин, уур амьсгалын өөрчлөлтийн яам, ITU-ийн төсөлд MCBI-ийн өгөгдлийг санал болгох** |
+| D5 | **Нийслэлийн Засаг даргын Тамгын газар, дүүргүүд** | Мөнгө биш, **байр, газар** (мөнгөн бус хувь нэмэр), аюултай хаягдал хадгалах зөвшөөрөл олгоход дэмжлэг | Хог хаягдал хариуцсан албатай уулзах. Пилотын төсвийн байрны зардлыг бууруулж чадна |
+| D6 | **Жижиг, дунд үйлдвэрийг хөгжүүлэх сан** | Хөнгөлөлттэй зээл | ХХК шууд хамрагдана. 2027 оны нөхцөл, хүүг шалгаагүй |
+| D7 | **Зээлийн батлан даалтын сан** | Барьцаа хүрэлцэхгүй үед банкны зээлд батлан даалт гаргах. ADB 2026 онд $60.8 саяар дэмжсэн | Ногоон зээл (2-р шат) авахад барьцааны асуудлыг шийднэ |
+| D8 | **Шинжлэх ухаан, технологийн сан (ШУТС, stf.gov.mn)** | Судалгааны төсөл. Тайвань–Монголын хамтарсан дуудлага гэх мэт | Их сургуулиар (МУИС) дамжиж хүсэлт гаргана. MCBI нь хэрэглээний түнш байна. Дотоодын 2027 оны дуудлагыг шалгах |
+
+### В. Дотоодын банк (2-р шатны нэмэлт)
+
+- **Хаан банк:** FMO-гийн зохион байгуулсан $172 саяын ногоон, ЖДҮ-ийн санхүүжилт (2026.10). Мөн дээрх EBRD–GCF GEFF.
+- **Голомт банк:** ADB-ийн $64 саяын ЖДҮ санхүүжилт (дээрх #8).
+- **Богд банк:** ADB-тэй хамтран **эмэгтэй эзэмшилтэй** бичил, жижиг, дунд бизнест ногоон санхүүжилт олгодог. MCBI-ийн эзэмшлийн бүтэц тохирох эсэхийг шалгах.
+
+### Дотоодын эх үүсвэрээр хийх ажил
+
+1. Засварын газар, флотын компаниудаас 5–10 урьдчилсан гэрээ (letter of intent) цуглуулах. Энэ нь гадаадын санхүүжүүлэгчдэд ч хамгийн хүчтэй нотолгоо болно.
+2. Нийслэлтэй байрны талаар ярих.
+3. БОАЖЯ болон ITU-ийн EPR төсөлтэй холбогдох.
+4. ЖДҮ хөгжүүлэх сан, Богд банкны нөхцөлийг тодруулах.
+
 ## Түншүүд (санхүүжүүлэгч биш, гэхдээ хүсэлтийг хүчирхэгжүүлнэ)
 
-- **Судлаачид:** Prates, Ganbat, Dornack, Karthe (2026). *Managing automotive end-of-life NiMH and Li-ion batteries in Mongolia.* Frontiers in Sustainability. Германы TU Dresden, Монгол-Германы Түүхий эд, технологийн их сургуультай (GMIT) холбоотой. Эрдэм шинжилгээний түнш болох боломжтой.
+- **Судлаачид:** Prates, Ganbat, Dornack, Karthe (2026). *Managing automotive end-of-life NiMH and Li-ion batteries in Mongolia.* Frontiers in Sustainability. Германы TU Dresden, Монгол-Германы Түүхий эд, технологийн их сургууль (GMIT), НҮБ-ын Их Сургуулийн Дрезден дэх хүрээлэн UNU Resource Nexus (хуучнаар UNU-FLORES)-тэй холбоотой. Daniel Karthe 2026 оны 9-р сараас UNU Resource Nexus-ийн захирал. Эрдэм шинжилгээний түнш болох боломжтой.
 - **Electrochem Mongol:** Налайх дахь хар тугалгат батарей дахин боловсруулах үйлдвэр. Гибрид батарейг боловсруулдаггүй тул өрсөлдөгч биш, харин түнш болох боломжтой.
 - **Импортлогчид, гибрид засварын газрууд:** EPR-д бэлтгэх хамтын санхүүжилт, батарей нийлүүлэх.
 
@@ -73,6 +108,8 @@
 
 **Stage 3, processing hub after an EPR law:** EU SWITCH-Asia (€2.5–4 M, consortium scale-up; Mongolia's eligibility to verify); GCF via MGFC or XacBank.
 
+**Domestic sources:** grants are only for the risky first 1–2 years; the centre must live on domestic revenue and finance. (A) Service revenue: diagnostics for hybrid repair shops and taxi/fleet operators; voluntary pre-EPR take-back agreements with vehicle importers; battery take-back services for mining companies. (B) Government: a battery EPR scheme (the 2017 Law on Waste covers hazardous waste in general; no battery-specific EPR appears to exist yet, to verify; an ITU 2024–2026 project is drafting EPR recommendations for Mongolia); premises or land from the Ulaanbaatar city government; SME Development Fund soft loans; the Credit Guarantee Fund (ADB-backed, $60.8 M); the Mongolian Foundation for Science and Technology via a university partner. (C) Domestic banks: Khan Bank (FMO-arranged $172 M green/MSME facility, October 2026), Golomt Bank (ADB $64 M), Bogd Bank (ADB green finance for women-owned MSMEs). First step: collect 5–10 letters of intent from repair shops and fleets.
+
 **Risk:** one source says exporting hybrid batteries from Mongolia has become illegal (not verified). If true, the model's revenue from selling grade-C packs abroad disappears, and the centre's break-even roughly doubles from ≈ 1,800 to ≈ 3,750 packs per year.
 
 ## Sources / Эх сурвалж
@@ -90,3 +127,10 @@
 - SWITCH-Asia call: https://www.switch-asia.eu/news/interested-in-applying-we-are-looking-for-innovative-projects-on-scp/
 - Prates et al. (2026), Frontiers in Sustainability: https://www.frontiersin.org/articles/10.3389/frsus.2026.1664408/full
 - Hybrid battery export barrier (secondary source, unverified): https://www.vietnam.vn/en/mong-co-doi-mat-he-luy-tu-xe-hybrid-cu-nhap-khau
+- ITU, Mongolia e-waste country page (Law on Waste 2017, EPR): https://www.itu.int/en/ITU-D/Environment/Pages/Priority-Areas/E-waste/Country%20Pages/Mongolia.aspx
+- ITU, Circular economy for electronics in Thailand and Mongolia (2024–2026, EPR framework): https://www.itu.int/en/ITU-D/Regional-Presence/AsiaPacific/Pages/Projects/Circular%20Economy%20for%20Electronics%20and%20Electricals%20in%20Thailand%20and%20Mongolia/Creating-a-Circular-Economy-for-Electronics-and-Electricals-in-Thailand-and-Mongolia.aspx
+- ADB, credit guarantee system loan: https://www.adb.org/news/adb-loan-help-expand-sme-financing-through-credit-guarantees
+- ADB–Bogd Bank, green financing for women-owned MSMEs: https://www.adb.org/news/adb-bogd-bank-partner-provide-green-financing-women-owned-msmes-mongolia
+- FMO, USD 172 M facility for Khan Bank (2026): https://www.fmo.nl/news-detail/8f62024f-ba83-4268-ae34-fb743568b466/fmo-arranges-usd-172-million-syndicated-facility-for-khan-bank-to-advance-green-growth-and-msme-inclusion-in-mongolia
+- Mongolian Foundation for Science and Technology overview (third-party): https://casrai.org/guides/mongolian-foundation-science-technology-mfst-funding-overview
+- UNU-FLORES becomes UNU Resource Nexus (2026): https://unu.edu/resource-nexus/announcement/unu-flores-becomes-unu-resource-nexus
