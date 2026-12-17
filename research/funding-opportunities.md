@@ -127,7 +127,7 @@
 - SWITCH-Asia call: https://www.switch-asia.eu/news/interested-in-applying-we-are-looking-for-innovative-projects-on-scp/
 - Prates et al. (2026), Frontiers in Sustainability: https://www.frontiersin.org/articles/10.3389/frsus.2026.1664408/full
 - Hybrid battery export barrier (secondary source, unverified): https://www.vietnam.vn/en/mong-co-doi-mat-he-luy-tu-xe-hybrid-cu-nhap-khau
-- Shirendev, E. *Монгол Улсын батарейн бүртгэл ба EPR шаардлагын үнэлгээ* (Battery registration and EPR requirements assessment for Mongolia), independent study
+- Shirendev, E. *Монгол Улсын батарейн бүртгэл ба EPR шаардлагын үнэлгээ* (Battery registration and EPR requirements assessment for Mongolia), independent study: https://independentresearcher.academia.edu/EnkhtsetsegShirendev
 - ITU, Mongolia e-waste country page (Law on Waste 2017, EPR): https://www.itu.int/en/ITU-D/Environment/Pages/Priority-Areas/E-waste/Country%20Pages/Mongolia.aspx
 - ITU, Circular economy for electronics in Thailand and Mongolia (2024–2026, EPR framework): https://www.itu.int/en/ITU-D/Regional-Presence/AsiaPacific/Pages/Projects/Circular%20Economy%20for%20Electronics%20and%20Electricals%20in%20Thailand%20and%20Mongolia/Creating-a-Circular-Economy-for-Electronics-and-Electricals-in-Thailand-and-Mongolia.aspx
 - ADB, credit guarantee system loan: https://www.adb.org/news/adb-loan-help-expand-sme-financing-through-credit-guarantees
