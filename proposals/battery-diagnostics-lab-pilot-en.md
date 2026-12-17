@@ -59,7 +59,7 @@ Over 18 months, the project will establish one pilot center and a limited collec
 
 - About 76.9% of Mongolia’s land area is affected by desertification and land degradation (UNDP Mongolia, 2020 data). Uncontrolled disposal of end-of-life batteries adds soil and water pollution risks to land that is already under pressure.
 
-- Mongolia currently has no legal framework for mandatory battery collection, take-back, or Extended Producer Responsibility (EPR) for manufacturers/importers, so the flow continues to accumulate unregulated.
+- A legal basis for Extended Producer Responsibility (EPR) of manufacturers and importers exists, but there is no national digital battery registry or battery passport, and collection and take-back requirements are not enforced in practice, so the flow continues to accumulate unregulated (Shirendev, battery registration and EPR requirements assessment).
 
 - Mongolia has not yet developed full-scale domestic production capacity to separate, assay, and purify rare earth elements and other critical minerals.
 
@@ -88,6 +88,12 @@ Over 18 months, the project will establish one pilot center and a limited collec
 Because EV battery volumes stay small until about 2035, a large plant is not needed now. Instead, the 18-month pilot will take in 1–2% of the annual hybrid flow (300–800 packs) and measure the share of packs that can be refurbished and their market price. These two numbers decide whether the centre can sustain itself after the pilot: in the base case it breaks even at ≈1,800 packs per year.
 
 *Sources: Ministry of Road and Transport (UNESCAP, 2025); National Statistics Office; MCBI scenario estimates (GitHub: research/waste-projection-2025-2040.md, research/financial-feasibility.md).*
+
+**Linking research, system and pilot.** Shirendev’s *Battery Registration and EPR Requirements Assessment for Mongolia* finds that a legal basis for producer and importer responsibility exists, but there is no national digital battery registry or battery passport, so batteries cannot be tracked from sale to end of life. In the regulations, “registration” refers to different things: the waste holder, a transfer of ownership, or periodic reporting. MCBI addresses this gap in three parts:
+
+1. **Research:** the EPR assessment that identified the legal gap.
+2. **System:** a battery registration system to close that gap.
+3. **Pilot:** the diagnostics lab tests every battery it receives and records it in the registration system. The registry thus starts working with real batteries and becomes a model for future EPR registration and reporting.
 
 Before a large-scale reprocessing plant can be planned outright, the battery flow, chemical composition, SOH, logistics, safety practices, and market channels need to be tested in practice. The pilot center will close this information gap and form the basis for the next decisions on policy, standards, and investment.
 
