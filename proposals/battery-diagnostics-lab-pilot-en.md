@@ -294,20 +294,22 @@ Classification thresholds will be set according to battery chemistry, manufactur
 
 Final figures will be determined by site, design, permitting requirements, battery voltage/chemistry, equipment technical specifications, and supplier quotes. The table below is the basic framework for developing the budget together with donors, partners, and investors.
 
+The amounts below are a preliminary estimate (v0.1, Dec 2026; 1 USD = 3,600 MNT). See [budget/README.md](../budget/README.md) for every line item and assumption. Final figures will be confirmed with supplier quotes.
+
 | **No.** | **Budget Category**                                       | **Basis of Estimate**                         | **Amount (MNT)** |
 |---------|-----------------------------------------------------------|-----------------------------------------------|------------------|
-| 1       | Baseline research, detailed technical-economic assessment | Person-months, travel, data                   | TBD              |
-| 2       | Design, permitting, legal/safety consulting               | Contracts, fees, certification                | TBD              |
-| 3       | Facility, renovation, engineering infrastructure          | m², lease/renovation, ventilation, electrical | TBD              |
-| 4       | Safe storage, fire and monitoring systems                 | Technical specification, 3 quotes             | TBD              |
-| 5       | Diagnostic and measurement equipment                      | Technical specification, calibration          | TBD              |
-| 6       | IT, QR, database, cybersecurity                           | Licensing, development, hardware              | TBD              |
-| 7       | PPE, packaging, transport, consumables                    | Unit price × planned quantity                 | TBD              |
-| 8       | Human resources, training, professional services          | Person-months, training days                  | TBD              |
-| 9       | Communications, stakeholder engagement, materials         | Events, publications, translation             | TBD              |
-| 10      | Monitoring, audit, insurance                              | Contracted services                           | TBD              |
-| 11      | Contingency                                               | 5–10% of approved direct costs                | TBD              |
-|         | TOTAL                                                     |                                               | TBD              |
+| 1       | Baseline research, detailed technical-economic assessment | Person-months, travel, data                   | 45,000,000 (≈ $12,500) |
+| 2       | Design, permitting, legal/safety consulting               | Contracts, fees, certification                | 56,000,000 (≈ $15,556) |
+| 3       | Facility, renovation, engineering infrastructure          | m², lease/renovation, ventilation, electrical | 149,250,000 (≈ $41,458) |
+| 4       | Safe storage, fire and monitoring systems                 | Technical specification, 3 quotes             | 124,800,000 (≈ $34,667) |
+| 5       | Diagnostic and measurement equipment                      | Technical specification, calibration          | 129,200,000 (≈ $35,889) |
+| 6       | IT, QR, database, cybersecurity                           | Licensing, development, hardware              | 50,200,000 (≈ $13,944) |
+| 7       | PPE, packaging, transport, consumables                    | Unit price × planned quantity                 | 76,000,000 (≈ $21,111) |
+| 8       | Human resources, training, professional services          | Person-months, training days                  | 474,425,000 (≈ $131,785) |
+| 9       | Communications, stakeholder engagement, materials         | Events, publications, translation             | 25,000,000 (≈ $6,944) |
+| 10      | Monitoring, audit, insurance                              | Contracted services                           | 42,000,000 (≈ $11,667) |
+| 11      | Contingency                                               | 5–10% of approved direct costs                | 117,187,500 (≈ $32,552) |
+|         | TOTAL                                                     |                                               | **1,289,062,500 (≈ $358,073)** |
 
 ## 12.1 Budget Approval Principles
 
