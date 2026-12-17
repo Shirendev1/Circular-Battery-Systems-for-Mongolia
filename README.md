@@ -70,6 +70,7 @@ These are early scenario estimates. The waste, capacity and financial models beh
 | [research/](research/) | 2026 baseline, data sources, EU Battery Regulation gap analysis, battery lifecycle model |
 | [data/](data/) | EV fleet projection scenarios |
 | [models/](models/) | Waste projection and financial models (Python, rerunnable) |
+| [research/funding-opportunities.md](research/funding-opportunities.md) | Funders and partners by project stage, with next steps |
 | [budget/](budget/) | Preliminary 18-month pilot lab budget (≈ 1.29 billion MNT / ≈ $358,000), line by line |
 
 ## Related

@@ -1,0 +1,89 @@
+# Санхүүжүүлэгч ба түншийн жагсаалт / Funders and Partners
+
+**Төлөв:** v0.1, 2026 оны 12-р сарын 17. Хугацаа, дүнг хүсэлт гаргахаас өмнө албан ёсны хуудаснаас **заавал** дахин шалгана. Зарим мэдээлэл гуравдагч сайтаас авсан, тэдгээрийг «шалгаагүй» гэж тэмдэглэсэн.
+
+Санхүүжүүлэх ажил: [18 сарын оношилгооны лабораторийн пилот](../proposals/battery-diagnostics-lab-pilot-mn.md), [төсөв](../budget/README.md) ≈1.29 тэрбум ₮ (≈ $358,000).
+
+[English summary below](#english)
+
+## Гол стратеги
+
+1. **Нэг санхүүжүүлэгч бүх төсвийг өгөхгүй.** $358,000-ыг 3–5 эх үүсвэрээс бүрдүүлнэ: жижиг буцалтгүй тусламж (≈ $20–70 мянга), Япон/Германы хөгжлийн түншлэл, мөнгөн бус хувь нэмэр (байр, тоног төхөөрөмж).
+2. **Японы өнцөг хамгийн хүчтэй.** Монгол дахь гибрид машины ихэнх нь Японоос ирсэн. Японы байгууллагууд энэ асуудлыг аль хэдийн судалж байна. Kitakyushu хот, Кюүшүгийн Технологийн Их Сургууль (Kyutech), МУИС-ийн оролцоотойгоор Монголыг гибрид/цахилгаан машины батарей дахин ашиглах, боловсруулах төв болгох санааг 2024 онд JICA-ийн семинарт танилцуулсан.
+3. **Буцалтгүй тусламж пилотод, зээл дараагийн шатанд.** Банкны ногоон зээл зөвхөн орлоготой болсон төвд тохирно.
+
+## 1-р шат: Пилот (2027–2028) — буцалтгүй тусламж, түншлэл
+
+| # | Санхүүжүүлэгч | Хэмжээ | Хугацаа | Тохирох байдал | Дараагийн алхам |
+|---|---|---|---|---|---|
+| 1 | **Японы ЭСЯ — Өвсний үндэс түвшний хүний аюулгүй байдлын төсөл (GGP / Kusanone)** | Монголд 1990 оноос хойш 613 төсөл, нийт ≈ $48 сая. Нэг төслийн дээд хэмжээг ЭСЯ-наас тодруулах | Жил бүр. Монголын 2027 оны хугацааг шалгаагүй | ТББ-д, тоног төхөөрөмж, барилгад. Японы гибрид батарейн асуудал шууд холбогдоно | ЭСЯ-ны вэб (mn.emb-japan.go.jp) шалгах, эдийн засгийн хэлтэст имэйл бичих |
+| 2 | **JICA + Kitakyushu / Kyutech / МУИС консорциум** | Хамтарсан төслийн хэлбэрээс хамаарна | Тогтмол хугацаагүй | Батарей дахин ашиглах төвийн санааг 2024 онд JICA-д танилцуулсан. MCBI-ийн пилот яг үүнд тохирно | МУИС-ийн холбогдох багшаар дамжуулж танилцах, хамтарсан захидал санал болгох |
+| 3 | **Австралийн ЭСЯ — Direct Aid Program (DAP)** | ≤ 30,000 австрали доллар, 1 жил | Жил бүр. 2025–26 оны хугацаа 2025.12.29 байсан. **2026–27 оны дуудлага одоо нээлттэй байж магадгүй** | Жижиг тоног төхөөрөмж, сургалт, SOP | **Энэ долоо хоногт** mongolia.embassy.gov.au/ulnb/DAP.html шалгах |
+| 4 | **GEF Жижиг тусламжийн хөтөлбөр (UNDP Монгол)** | ≈ $50,000, ≤18 сар (шалгаагүй) | 2026 оны хугацаа (7, 8-р сар) өнгөрсөн. 2027 оныг хүлээх | Аюултай хог хаягдал, хөрс, ус хамгаалал | UNDP Монголын SGP зохицуулагчтай холбогдож дараагийн дуудлагыг асуух |
+| 5 | **Toyota Foundation — Олон улсын тусламжийн хөтөлбөр** | 1 жилд ¥5 сая, 2 жилд ¥10 сая | 2026 оны хугацаа (5-р сар) өнгөрсөн. 2027 оны дуудлага ≈ хавар | Олон улсын баг шаарддаг (Монгол + Япон). Prius-ын асуудал сэдэвт тохирно | Японы түнштэй (Kyutech г.м.) хамтарсан баг бүрдүүлэх |
+| 6 | **GIZ — develoPPP** | Classic: €100k–2 сая (зардлын ≤50%); Ventures: ≤ €100k | Хугацаа нь эх сурвалжуудад зөрүүтэй | Компани шаардана: Classic-д ЕХ/OECD-д төвтэй, жилийн борлуулалт ≥ €800k. MCBI шууд хамаарахгүй, **Герман/Европын түнш компаниар дамжина**. Монгол хамрагдах эсэхийг шалгаагүй | developpp.de дээр улсын жагсаалт шалгах, түнш компани хайх |
+| 7 | **GIZ / Changing Transport (TUMI)** | Санхүүжүүлэгч биш, мэдлэгийн түнш | — | 2022 онд «Монгол дахь гибрид машины батарейн менежмент» тайлан гаргасан | Тайланг эшлэх, хамтын ажиллагааны захидал хүсэх |
+
+## 2-р шат: Пилотын дараах төв (2029–) — ногоон зээл
+
+| # | Эх үүсвэр | Хэмжээ | Тохирох байдал |
+|---|---|---|---|
+| 8 | **ADB — Голомт банкны $64 саяын ЖДҮ санхүүжилт** (2026.07) | Банкаар дамжсан зээл | Санхүүжүүлэх салбарт **хог хаягдлын менежмент** орсон |
+| 9 | **Монголын Ногоон Санхүүжилтийн Корпораци (МНСК)** (GCF-ийн дэмжлэгтэй, 2026.08-д байгуулагдсан) | Хөнгөлөлттэй зээл, хувь эзэмшил, төсөл бэлтгэх дэмжлэг | Хог хаягдлын төслийг санхүүжүүлэх эсэхийг шалгаагүй |
+| 10 | **EBRD + GCF — GEFF** (Хаан банк, ХасБанк) | Банкаар дамжсан зээл | Нөөцийн үр ашигт байдлын зээл. Хаан банкинд 2026 онд $80 сая олгосон |
+
+## 3-р шат: Боловсруулах үйлдвэр (EPR хууль батлагдсаны дараа)
+
+| # | Эх үүсвэр | Хэмжээ | Тайлбар |
+|---|---|---|---|
+| 11 | **ЕХ — SWITCH-Asia** | €2.5–4 сая (зардлын 25–75%) | Пилотоо өргөтгөх (scale-up) олон улсын консорциумд зориулсан. Монгол хамрагдах эсэх, хугацааг EU Funding & Tenders порталаас шалгах |
+| 12 | **GCF** (МНСК эсвэл ХасБанкаар дамжуулан) | Том хэмжээ | Зөвхөн EPR-ийн санхүүжилт, хангалттай урсгалтай үед |
+
+## Түншүүд (санхүүжүүлэгч биш, гэхдээ хүсэлтийг хүчирхэгжүүлнэ)
+
+- **Судлаачид:** Prates, Ganbat, Dornack, Karthe (2026). *Managing automotive end-of-life NiMH and Li-ion batteries in Mongolia.* Frontiers in Sustainability. Германы TU Dresden, Монгол-Германы Түүхий эд, технологийн их сургуультай (GMIT) холбоотой. Эрдэм шинжилгээний түнш болох боломжтой.
+- **Electrochem Mongol:** Налайх дахь хар тугалгат батарей дахин боловсруулах үйлдвэр. Гибрид батарейг боловсруулдаггүй тул өрсөлдөгч биш, харин түнш болох боломжтой.
+- **Импортлогчид, гибрид засварын газрууд:** EPR-д бэлтгэх хамтын санхүүжилт, батарей нийлүүлэх.
+
+## ⚠️ Анхааруулах эрсдэл: NiMH батарейн экспорт
+
+Нэг эх сурвалжид Монголоос гибрид батарей **экспортлохыг хууль бусаар тооцох болсон** гэж бичсэн байна (шалгаагүй). Хэрэв энэ үнэн бол санхүүгийн загварт «C ангиллын батарейг гадагш зарна» гэсэн орлого тасарна. Тэгвэл хадгалах зардал (≈1,000 ₮/кг) нэмэгдэж, оношилгооны төвийн зардал нөхөх хэмжээ жилд **≈1,800-аас ≈3,750 батарей** болж хоёр дахин өснө. Үүнийг Байгаль орчин, уур амьсгалын өөрчлөлтийн яам болон Базелийн конвенцийн үндэсний зохицуулагчаас тодруулах хэрэгтэй.
+
+## Энэ сард хийх ажил (давуу эрэмбээр)
+
+1. Австралийн DAP-ийн 2026–27 оны дуудлагыг шалгах. Нээлттэй бол 1 долоо хоногт хүсэлт бэлтгэнэ.
+2. Японы ЭСЯ-нд GGP-ийн талаар имэйл бичих.
+3. Kitakyushu / Kyutech / МУИС-ийн багийг олж холбогдох.
+4. NiMH экспортын хууль эрх зүйн байдлыг тодруулах.
+5. UNDP Монголын GEF SGP-ийн 2027 оны дуудлагыг асуух.
+
+---
+
+<a id="english"></a>
+## English summary
+
+**Strategy:** no single funder will cover the ≈ $358,000 pilot. Combine 3–5 sources: small grants ($20–70k each), Japanese or German development partnerships, and in-kind support. The **Japan angle is strongest**: most of Mongolia's hybrids come from Japan, and a Kitakyushu city / Kyutech / National University of Mongolia group presented a plan at a 2024 JICA seminar to make Mongolia a hub for HEV/EV battery reuse and recycling.
+
+**Stage 1, pilot (grants):** Embassy of Japan GGP; JICA with the Kitakyushu/Kyutech/NUM group; Australian Direct Aid Program (≤ AUD 30,000, annual; the 2026–27 round may be open now); GEF Small Grants Programme Mongolia (≈ $50k, unverified; 2026 deadlines passed); Toyota Foundation International Grant (¥5–10 M, multinational team; 2026 deadline passed); GIZ develoPPP (only through an EU/OECD partner company; Mongolia's eligibility not verified); GIZ Changing Transport as a knowledge partner.
+
+**Stage 2, centre after the pilot (green loans):** ADB–Golomt Bank $64 M MSME facility (includes waste management); Mongolia Green Finance Corporation (GCF-backed, launched August 2026); EBRD–GCF GEFF via Khan Bank and XacBank.
+
+**Stage 3, processing hub after an EPR law:** EU SWITCH-Asia (€2.5–4 M, consortium scale-up; Mongolia's eligibility to verify); GCF via MGFC or XacBank.
+
+**Risk:** one source says exporting hybrid batteries from Mongolia has become illegal (not verified). If true, the model's revenue from selling grade-C packs abroad disappears, and the centre's break-even roughly doubles from ≈ 1,800 to ≈ 3,750 packs per year.
+
+## Sources / Эх сурвалж
+
+- Embassy of Japan in Mongolia, GGP history (Montsame interview): https://montsame.mn/en/read/373448
+- JICA seminar 2024 (Mongolia HEV/EV battery reuse hub): https://www.jica.go.jp/information/seminar/2024/n_files/1556319_04.pdf
+- Australian Embassy Mongolia, Direct Aid Program: https://mongolia.embassy.gov.au/ulnb/DAP.html
+- GEF SGP Mongolia (fundsforNGOs listing, unverified): https://www2.fundsforngos.org/cat/open-call-for-gef-small-grants-programme-mongolia/
+- Toyota Foundation 2026 International Grant Program: https://www.toyotafound.or.jp/english/grant/international/
+- develoPPP Classic 2026 (secondary source): https://impactdots.com/blog/developpp-classic-project-funding-for-companies-2026/
+- Changing Transport, *Management of batteries from end-of-life hybrid vehicles in Mongolia* (2022): https://changing-transport.org/publications/management-of-batteries-mongolia/
+- ADB–Golomt Bank $64 M loan (2026): https://www.crowdfundinsider.com/2026/07/289717-adb-golomt-green-finance-lending-mongolia/
+- GCF, Mongolia Green Finance Corporation: https://www.greenclimate.fund/about/news-and-updates/green-climate-fund-backs-new-national-platform-scale-green-investment-mongolia
+- EBRD–GCF GEFF Mongolia (2026): https://www.ebrd.com/home/news-and-events/news/2026/ebrd-and-gcf-launch-mongolia-geff-greening-financial-systems-fra.html
+- SWITCH-Asia call: https://www.switch-asia.eu/news/interested-in-applying-we-are-looking-for-innovative-projects-on-scp/
+- Prates et al. (2026), Frontiers in Sustainability: https://www.frontiersin.org/articles/10.3389/frsus.2026.1664408/full
+- Hybrid battery export barrier (secondary source, unverified): https://www.vietnam.vn/en/mong-co-doi-mat-he-luy-tu-xe-hybrid-cu-nhap-khau
