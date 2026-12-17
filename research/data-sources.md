@@ -94,7 +94,7 @@ This document provides comprehensive source attribution and validation methodolo
 | Average Battery Size (2024–2025) | 55 kWh | Trend toward higher capacity models |
 | Battery Lifespan | 8–10 years | Manufacturer specs; 70–80% SoH degradation threshold |
 | Second-Life Reuse Rate | 20–30% | Preliminary; needs validation against regional pilots |
-| Technology Mix | ~95% Li-ion / ~5% LFP | Estimated from Chinese import market |
+| Technology Mix | ~100% Li-ion; within Li-ion, mostly LFP (≈ 75%) and the rest NMC/NCA | LFP is itself a Li-ion chemistry (the earlier "~95% Li-ion / ~5% LFP" split was wrong). LFP was 74.6% of China's EV battery installations in 2024 (CABIA, via [SMM](https://news.metal.com/newscontent/103137610/Chinas-annual-power-battery-installation-volume-shoots-up-415-in-2024)); Mongolia's EV imports are mostly Chinese. Mongolian chemistry mix not yet verified |
 
 ### Calculated Metrics (Issue #7 Comment #1)
 
