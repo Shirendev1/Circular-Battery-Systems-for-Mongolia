@@ -8,6 +8,7 @@
 
 ## Гол стратеги
 
+0. **MCBI нь ХХК.** Ихэнх буцалтгүй тусламж (Японы GGP, Австралийн DAP, GEF SGP) ашгийн бус байгууллагад олгогддог. Иймд эдгээрт **ашгийн бус түнш (их сургууль эсвэл ТББ) хүсэлт гаргагч**, MCBI ХХК техникийн хэрэгжүүлэгч байна. Харин банкны ногоон зээл (2-р шат), develoPPP-ийн түншлэлд ХХК шууд оролцож болно.
 1. **Нэг санхүүжүүлэгч бүх төсвийг өгөхгүй.** $358,000-ыг 3–5 эх үүсвэрээс бүрдүүлнэ: жижиг буцалтгүй тусламж (≈ $20–70 мянга), Япон/Германы хөгжлийн түншлэл, мөнгөн бус хувь нэмэр (байр, тоног төхөөрөмж).
 2. **Японы өнцөг хамгийн хүчтэй.** Монгол дахь гибрид машины ихэнх нь Японоос ирсэн. Японы байгууллагууд энэ асуудлыг аль хэдийн судалж байна. Kitakyushu хот, Кюүшүгийн Технологийн Их Сургууль (Kyutech), МУИС-ийн оролцоотойгоор Монголыг гибрид/цахилгаан машины батарей дахин ашиглах, боловсруулах төв болгох санааг 2024 онд JICA-ийн семинарт танилцуулсан.
 3. **Буцалтгүй тусламж пилотод, зээл дараагийн шатанд.** Банкны ногоон зээл зөвхөн орлоготой болсон төвд тохирно.
@@ -61,6 +62,8 @@
 
 <a id="english"></a>
 ## English summary
+
+**MCBI is an LLC.** Most grants (GGP, DAP, GEF SGP) go to non-profits, so a non-profit partner (a university or NGO) applies and MCBI LLC is the technical implementing partner; green bank loans and develoPPP partnerships can involve the LLC directly.
 
 **Strategy:** no single funder will cover the ≈ $358,000 pilot. Combine 3–5 sources: small grants ($20–70k each), Japanese or German development partnerships, and in-kind support. The **Japan angle is strongest**: most of Mongolia's hybrids come from Japan, and a Kitakyushu city / Kyutech / National University of Mongolia group presented a plan at a 2024 JICA seminar to make Mongolia a hub for HEV/EV battery reuse and recycling.
 
