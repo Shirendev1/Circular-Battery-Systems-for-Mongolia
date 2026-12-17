@@ -30,8 +30,8 @@ To determine:
 | 1 | EV adoption forecast (low / base / high) | Published: [data/ev-projections-scenarios.json](data/ev-projections-scenarios.json) |
 | 2 | Historical EV stock baseline | Partly verified: [research/data-sources.md](research/data-sources.md) |
 | 3 | Battery end-of-life waste projection (2025–2040) | Published (v0.1): [research/waste-projection-2025-2040.md](research/waste-projection-2025-2040.md) |
-| 4 | Plant capacity scenario modeling | In development |
-| 5 | Financial feasibility assessment | In development |
+| 4 | Plant capacity scenario modeling | Partly published: hub feedstock and break-even in [research/financial-feasibility.md](research/financial-feasibility.md) |
+| 5 | Financial feasibility assessment | Published (v0.1): [research/financial-feasibility.md](research/financial-feasibility.md) |
 | 6 | Regulatory and EPR mapping | Published: [research/policy/](research/policy/) |
 
 ---
