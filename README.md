@@ -31,7 +31,7 @@ To determine:
 | 2 | Historical EV stock baseline | Partly verified: [research/data-sources.md](research/data-sources.md) |
 | 3 | Battery end-of-life waste projection (2025–2040) | Published (v0.1): [research/waste-projection-2025-2040.md](research/waste-projection-2025-2040.md) |
 | 4 | Plant capacity scenario modeling | Partly published: hub feedstock and break-even in [research/financial-feasibility.md](research/financial-feasibility.md) |
-| 5 | Financial feasibility assessment | Published (v0.1): [research/financial-feasibility.md](research/financial-feasibility.md) |
+| 5 | Financial feasibility assessment | Published (v0.1): [research/financial-feasibility.md](research/financial-feasibility.md); pilot lab budget: [budget/](budget/) |
 | 6 | Regulatory and EPR mapping | Published: [research/policy/](research/policy/) |
 
 ---
@@ -69,6 +69,8 @@ These are early scenario estimates. The waste, capacity and financial models beh
 | [proposals/](proposals/) | Battery diagnostics lab pilot proposal (EN/MN), low-carbon recycling plant concept note (EN/MN) |
 | [research/](research/) | 2026 baseline, data sources, EU Battery Regulation gap analysis, battery lifecycle model |
 | [data/](data/) | EV fleet projection scenarios |
+| [models/](models/) | Waste projection and financial models (Python, rerunnable) |
+| [budget/](budget/) | Preliminary 18-month pilot lab budget (≈ 1.29 billion MNT / ≈ $358,000), line by line |
 
 ## Related
 

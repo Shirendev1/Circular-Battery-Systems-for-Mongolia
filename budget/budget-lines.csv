@@ -1,0 +1,51 @@
+category,item_mn,item_en,unit_mn,unit_en,qty,unit_cost_mnt,source_mn,source_en
+1,Техник-эдийн засгийн нарийвчилсан үнэлгээний зөвлөх,Techno-economic feasibility consultant,гэрээ,contract,1,30000000,Үндэсний зөвлөхийн жишиг үнэ,National consultant benchmark
+1,Хээрийн судалгаа: Улаанбаатар; Дархан; Хөвсгөл (унаа; томилолт),Field survey: Ulaanbaatar; Darkhan; Khövsgöl (travel; per diem),аялал,trip,3,4000000,3 хүн × 5 өдөр,3 people × 5 days
+1,Мэдээлэл худалдан авах; орчуулга,Data purchase; translation,багц,lot,1,3000000,Таамаг,Assumption
+2,Байрны инженерийн зураг төсөл (агааржуулалт; гал; цахилгаан),Engineering design (ventilation; fire; electrical),гэрээ,contract,1,25000000,Эрх бүхий зураг төслийн компани,Licensed design company
+2,Магадлал; зөвшөөрлийн хураамж,Design review; permit fees,багц,lot,1,8000000,Таамаг,Assumption
+2,Байгаль орчны үнэлгээ (ерөнхий/нарийвчилсан),Environmental impact assessment,гэрээ,contract,1,15000000,Хэрэв нарийвчилсан БОНБҮ шаардвал нэмэгдэнэ,Higher if a detailed EIA is required
+2,Хууль; гал түймрийн аюулгүй байдлын зөвлөгөө,Legal and fire-safety advice,гэрээ,contract,1,8000000,Таамаг,Assumption
+3,Агуулахын түрээс 150 м² (4–18 сар),Warehouse lease 150 m² (months 4–18),сар,month,15,3750000,25 000 ₮/м²/сар,25 000 MNT/m²/month
+3,Засвар: галд тэсвэртэй хана; шал; асгаралт тогтоох,Renovation: fire separation; floor; spill containment,м²,m²,150,250000,Таамаг,Assumption
+3,Агааржуулалт ба утаа соруулах систем,Ventilation and exhaust,багц,lot,1,18000000,Таамаг,Assumption
+3,Цахилгааны шинэчлэл; газардуулга; ослын гэрэлтүүлэг,Electrical upgrade; grounding; emergency lighting,багц,lot,1,15000000,Таамаг,Assumption
+3,Халаалт; цахилгаан; ус (4–18 сар),Heating; electricity; water (months 4–18),сар,month,15,1500000,Өвлийн улирлыг багтаасан,Includes winter heating
+4,Литийн батарейн галд тэсвэртэй хадгалах шүүгээ,Fire-rated lithium battery storage cabinet,ширхэг,unit,3,21600000,≈ $6 000 (импорт; тээвэр),≈ $6 000 incl. import and freight
+4,Карантины сав; галд тэсвэртэй хайрцаг; вермикулит,Quarantine bins; fire-resistant containers; vermiculite,багц,lot,1,12000000,Таамаг,Assumption
+4,Гал илрүүлэх ба унтраах систем; хий/утаа мэдрэгч,Fire detection and suppression; gas/smoke detectors,багц,lot,1,30000000,Таамаг,Assumption
+4,Дулааны камер (суурин + гар),Thermal cameras (fixed + handheld),багц,lot,1,10000000,Таамаг,Assumption
+4,CCTV ба нэвтрэх хяналт,CCTV and access control,багц,lot,1,8000000,Таамаг,Assumption
+5,Олон сувагт battery analyzer/cycler (элемент ба модуль),Multi-channel battery analyzer/cycler (cell and module),багц,lot,1,90000000,≈ $25 000,≈ $25 000
+5,Тусгаарлалтын эсэргүүцэл хэмжигч,Insulation resistance tester,ширхэг,unit,1,5400000,≈ $1 500,≈ $1 500
+5,Дотоод эсэргүүцэл хэмжигч,Internal resistance tester,ширхэг,unit,1,10800000,≈ $3 000,≈ $3 000
+5,CAT IV мультиметр; гүйдлийн хавчаар,CAT IV multimeters; current clamps,багц,lot,1,4000000,Таамаг,Assumption
+5,CAN/BMS интерфейс ба програм,CAN/BMS interface and software,багц,lot,1,7000000,Таамаг,Assumption
+5,Платформ жин; өргөх/зөөх тэрэг,Platform scale; lifting/handling cart,багц,lot,1,6000000,Таамаг,Assumption
+5,Калибровк ба засвар үйлчилгээ,Calibration and maintenance,багц,lot,1,6000000,Таамаг,Assumption
+6,Компьютер,Computers,ширхэг,unit,4,3500000,Таамаг,Assumption
+6,QR шошгоны принтер; сканнер,QR label printers; scanners,багц,lot,1,4000000,Таамаг,Assumption
+6,Хостинг ба нөөцлөлт,Hosting and backup,сар,month,18,400000,Таамаг,Assumption
+6,MCBI-EPR-system-ийг лабораторитой холбох хөгжүүлэлт,Integrating MCBI-EPR-system with the lab,гэрээ,contract,1,20000000,Таамаг,Assumption
+6,Кибер аюулгүй байдлын аудит,Cybersecurity audit,гэрээ,contract,1,5000000,Таамаг,Assumption
+7,PPE: тусгаарлагч бээлий; нүүрний хаалт; нумын хамгаалалт; амьсгалын хамгаалалт,PPE: insulating gloves; face shields; arc-flash; respirators,хүн,person,8,1875000,8 хүн,8 people
+7,Гэмтэлтэй литийн батарейн UN баталгаат савлагаа,UN-certified packaging for damaged lithium batteries,багц,lot,1,15000000,ADR P908/P911,ADR P908/P911
+7,Цуглуулах цэгээс тээвэрлэх (зөвшөөрөлтэй тээвэрлэгч),Transport from collection points (licensed carrier),багц,lot,1,25000000,3–5 цэг; 8 сар,3–5 points; 8 months
+7,C ангиллын батарейг зөвшөөрөлтэй операторт шилжүүлэх төлбөр,Fees for handing class C batteries to licensed operator,багц,lot,1,15000000,Таамаг,Assumption
+7,Хэрэглэгдэхүүн,Consumables,багц,lot,1,6000000,Таамаг,Assumption
+8,Төслийн захирал (50%),Project director (50%),хүн-сар,person-month,9,5000000,18 сар × 50%,18 months × 50%
+8,Төслийн менежер,Project manager,хүн-сар,person-month,18,4000000,Таамаг,Assumption
+8,Техникийн ахлагч (батарей/цахилгааны инженер),Technical lead (battery/electrical engineer),хүн-сар,person-month,16,5000000,Таамаг,Assumption
+8,ХАБЭА/байгаль орчны ажилтан,HSE/environment officer,хүн-сар,person-month,15,3500000,Таамаг,Assumption
+8,Өгөгдөл ба мөрдөх системийн ажилтан,Data and traceability officer,хүн-сар,person-month,15,3500000,Таамаг,Assumption
+8,Оператор/техникч (2 хүн),Operators/technicians (2 people),хүн-сар,person-month,22,2800000,2 × 11 сар,2 × 11 months
+8,Санхүү/худалдан авалт (50%),Finance/procurement (50%),хүн-сар,person-month,9,3000000,18 сар × 50%,18 months × 50%
+8,Ажил олгогчийн нийгмийн даатгал (≈12.5%),Employer social insurance (≈12.5%),%,%,0,0,Цалингийн дүнгээс автоматаар,Calculated from salaries
+8,Сургалт; ослын дадлага; гадны гэрчилгээ,Training; emergency drills; external certification,багц,lot,1,15000000,Таамаг,Assumption
+8,Олон улсын шинжээчийн зайн дэмжлэг,International expert remote support,гэрээ,contract,1,20000000,Таамаг,Assumption
+9,Оролцогч талын семинар,Stakeholder workshops,удаа,event,4,3000000,Таамаг,Assumption
+9,Мэдээлэл түгээх материал; цуглуулах цэгийн тэмдэг,Awareness materials; collection-point signage,багц,lot,1,8000000,Таамаг,Assumption
+9,Орчуулга; хэвлэл,Translation; printing,багц,lot,1,5000000,Таамаг,Assumption
+10,Дунд хугацааны ба эцсийн хөндлөнгийн үнэлгээ,Mid-term and final external evaluation,гэрээ,contract,1,20000000,Таамаг,Assumption
+10,Санхүүгийн аудит,Financial audit,гэрээ,contract,1,10000000,Таамаг,Assumption
+10,Даатгал: эд хөрөнгө ба хариуцлага (15 сар),Insurance: property and liability (15 months),сар,month,15,800000,Таамаг,Assumption
